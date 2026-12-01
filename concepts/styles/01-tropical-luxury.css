@@ -1,3 +1,4 @@
+
 .luxury-concept{--forest:#163c2b;--forest-dark:#0d2118;--cream:#f4f0e5;--gold:#c8a86a;--ink:#172a20;--button-bg:#c8a86a;--button-fg:#172a20;background:var(--cream);color:var(--ink)}
 .luxury-header{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
 .luxury-header .site-nav{padding:25px clamp(22px,6vw,88px)}

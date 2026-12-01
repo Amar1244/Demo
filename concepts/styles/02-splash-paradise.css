@@ -73,6 +73,7 @@
 .splash-footer .brand small{color:#a7e2df}
 .splash-footer .floating-book{background:var(--yellow);color:#074b59}
 @media(max-width:680px){
+  .splash-header{position:relative}
   .splash-hero{grid-template-columns:1fr;gap:30px;padding:45px 6% 100px}
   .splash-hero h1{font-size:clamp(70px,20vw,112px)}
   .splash-hero-media{height:370px;margin:0 10px 0 3px}

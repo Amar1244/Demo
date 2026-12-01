@@ -90,6 +90,7 @@
   .splash-food>img{height:300px}
   .splash-faq{grid-template-columns:1fr;gap:25px}
   .splash-faq .splash-section-heading{margin-bottom:0}
+  .splash-concept .floating-book{display:none}
 }
 @media(prefers-reduced-motion:reduce){.splash-marquee>div{animation:none;transform:none}}
 @media(hover:hover) and (pointer:fine){

@@ -1,0 +1,109 @@
+.bento-concept{--teal:#086669;--mint:#d6ece2;--cream:#f1f5ea;--yellow:#f6cb59;--button-bg:#086669;--button-fg:#fff;background:#eaf3ec;color:#104e50}
+.bento-header{background:#eaf3ec}
+.bento-grid{display:grid;grid-template-columns:1.1fr 1fr .75fr;grid-template-rows:240px 230px 175px;gap:13px;padding:18px 5% 55px}
+.bento-tile{position:relative;overflow:hidden;border:0;border-radius:17px}
+.bento-welcome{grid-row:span 2;display:flex;flex-direction:column;justify-content:center;padding:35px;background:#d5ebdf}
+.bento-welcome h1{margin:12px 0;font:700 clamp(46px,6.3vw,82px)/.88 "DM Sans",Arial,sans-serif;letter-spacing:-.075em}
+.bento-welcome h1 em{color:#f0a952;font-style:normal}
+.bento-welcome>p{max-width:330px;color:#4f6b61;font-size:13px}
+.bento-cta{align-self:flex-start;margin-top:12px;padding:12px 15px;border-radius:9px;background:#086669;color:#fff;font-size:11px;font-weight:700}
+.bento-pool{grid-column:2;grid-row:span 2;padding:0;background:#c4e7de}
+.bento-pool img,.bento-nature img,.bento-room img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.bento-pool:hover img,.bento-nature:hover img,.bento-room:hover img{transform:scale(1.045)}
+.bento-pool>span,.bento-nature>span,.bento-room>span{position:absolute;right:12px;bottom:12px;left:12px;display:flex;justify-content:space-between;padding:9px 11px;border-radius:8px;background:#f1f5eaf0;font-size:9px;font-weight:900;letter-spacing:.1em}
+.bento-pool>span b{font-size:15px}
+.bento-number{display:flex;align-items:center;gap:13px;padding:20px;background:#f6cb59}
+.bento-number strong{font:700 72px/.8 "DM Sans",Arial,sans-serif;letter-spacing:-.1em}
+.bento-number>span{font-size:10px;font-weight:900;letter-spacing:.1em}
+.bento-number small{align-self:end;margin-left:auto;font-size:9px}
+.bento-booking{display:flex;flex-direction:column;justify-content:space-between;padding:21px;background:#086669;color:#fff}
+.bento-booking .eyebrow{font-size:8px}
+.bento-booking>strong{font:700 31px/.95 "DM Sans",Arial,sans-serif;letter-spacing:-.05em}
+.bento-booking>strong span{color:#f6cb59}
+.bento-booking small{font-size:9px;opacity:.75}
+.bento-nature{grid-column:1;grid-row:3;padding:0;background:#97c5ad}
+.bento-meals{display:flex;flex-direction:column;justify-content:center;padding:20px;background:#f0a952;color:#263a31}
+.bento-meals .eyebrow{font-size:8px}
+.bento-meals strong{font:700 40px/.95 "DM Sans",Arial,sans-serif}
+.bento-meals>span:last-child{margin-top:8px;font-size:9px}
+.bento-room{grid-column:3;grid-row:3;padding:0;background:#c8ded4}
+.bento-experiences{padding:75px 7%}
+.bento-experiences .section-title h2,.bento-prices .section-title h2,.bento-gallery .section-title h2{font:700 clamp(44px,6vw,74px)/.9 "DM Sans",Arial,sans-serif;letter-spacing:-.075em}
+.bento-activity-grid{display:grid;grid-template-columns:1.25fr .9fr .9fr;gap:13px}
+.bento-activity{position:relative;min-height:360px;overflow:hidden;padding:0 0 20px;border-radius:15px;background:#fff}
+.bento-activity>span{position:absolute;top:13px;left:13px;z-index:1;padding:7px 9px;border-radius:20px;background:#f1f5e9;font-size:8px;font-weight:900}
+.bento-activity img{width:100%;height:210px;object-fit:cover}
+.bento-activity h3,.bento-activity p,.bento-activity>button{margin-right:18px;margin-left:18px}
+.bento-activity h3{margin-top:16px;margin-bottom:7px;font:700 25px "DM Sans",Arial,sans-serif;letter-spacing:-.05em}
+.bento-activity p{font-size:11px;color:#5c7168}
+.bento-activity details{margin:0 18px;font-size:10px}
+.bento-activity summary{cursor:pointer;padding:7px 0;border-top:1px solid #104e5030;font-weight:700}
+.bento-activity details p{margin:5px 0 0}
+.bento-activity>button{padding:0 0 4px;border:0;border-bottom:1px solid;background:none;font-size:10px}
+.activity-outdoor{background:#d5ebdf}.activity-games{background:#f6cb59}.activity-dining{background:#c7e9e5}
+.bento-prices{display:grid;grid-template-columns:.6fr 1.4fr;gap:6%;padding:75px 7%;background:#d6ece2}
+.bento-prices .rates{gap:12px}
+.bento-prices .rate-card{border:0;border-radius:14px;background:#f8fbf4}
+.bento-prices .rate-card h3{font:700 28px "DM Sans",Arial,sans-serif}
+.bento-prices .rate-card .button{border-radius:9px}
+.bento-gallery{padding:75px 0 75px 7%}
+.bento-gallery .gallery-photo{border-radius:13px}
+.bento-gallery .gallery-photo img{height:290px}
+.bento-booking-section{display:grid;grid-template-columns:.7fr 1.3fr;gap:6%;align-items:center;padding:75px 8%;background:#086669;color:#fff}
+.bento-booking-section h2{font:700 clamp(43px,6vw,75px)/.9 "DM Sans",Arial,sans-serif;letter-spacing:-.07em}
+.bento-booking-section .button{border-radius:8px;background:#f6cb59;color:#124848}
+.bento-faq{max-width:950px;padding:75px 8%}
+.bento-faq h2{font:700 46px "DM Sans",Arial,sans-serif;letter-spacing:-.06em}
+.bento-faq details{border-color:#08666935}
+.bento-faq summary{font-weight:700}
+.bento-text{margin-top:15px;padding:0 0 5px;border:0;border-bottom:1px solid;background:none;font-size:11px}
+.bento-location{background:#d5ebdf}
+.bento-location h2{font:700 clamp(42px,5vw,65px)/.9 "DM Sans",Arial,sans-serif;letter-spacing:-.07em}
+.bento-footer{background:#104e50;color:#f1f5ea}
+.bento-footer .brand small{color:#b4d6c6}
+.bento-concept .floating-book{background:#086669}
+@media(max-width:900px){.bento-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 210px 180px}.bento-welcome{grid-column:1;grid-row:span 2}.bento-pool{grid-column:2;grid-row:span 2}.bento-nature{grid-column:1}.bento-meals{grid-column:2;grid-row:3}.bento-number,.bento-booking,.bento-room{display:none}.bento-activity-grid{grid-template-columns:1fr 1fr}.activity-dining{display:none}}
+@media(max-width:680px){
+  .bento-grid{grid-template-columns:1fr 1fr;grid-template-rows:240px 290px 160px;padding:10px 4% 40px;gap:9px}
+  .bento-welcome{grid-column:1/3;grid-row:1;padding:24px}
+  .bento-welcome h1{font-size:clamp(47px,12vw,70px)}
+  .bento-pool{grid-column:1/3;grid-row:2}
+  .bento-nature{grid-column:1/3;grid-row:3}
+  .bento-activity-grid{grid-template-columns:1fr}
+  .bento-activity{min-height:320px}
+  .bento-activity img{height:190px}
+  .bento-prices{grid-template-columns:1fr;gap:15px;padding:60px 5%}
+  .bento-prices .rates{grid-template-columns:1fr}
+  .bento-gallery{padding-left:5%}
+  .bento-gallery .gallery-photo img{height:250px}
+  .bento-booking-section{grid-template-columns:1fr;gap:15px;padding:60px 6%}
+  .bento-faq{padding:60px 6%}
+}
+@media(hover:hover) and (pointer:fine){
+  .bento-pool,.bento-nature,.bento-room,.bento-activity{transition:transform .3s ease,box-shadow .3s ease}
+  .bento-pool:hover,.bento-pool:focus-visible,.bento-nature:hover,.bento-nature:focus-visible,.bento-room:hover,.bento-room:focus-visible,.bento-activity:hover,.bento-activity:focus-within{transform:translateY(-5px);box-shadow:0 15px 28px #104e5023}
+  .bento-activity img{transition:transform .45s}
+  .bento-activity:hover img,.bento-activity:focus-within img{transform:scale(1.04)}
+  .bento-activity summary,.bento-activity>button{transition:color .2s}
+  .bento-activity summary:hover,.bento-activity summary:focus-visible,.bento-activity>button:hover,.bento-activity>button:focus-visible{color:#d17735}
+}
+/* Modular bento nav composed of separate rounded interface tiles. */
+.bento-header{background:transparent}
+.bento-header .site-nav{width:90%;margin:12px auto;padding:10px;border:1px solid #d6e5dc;border-radius:17px;background:#fff;box-shadow:0 8px 24px #104e5010}
+.bento-header .brand strong{font:700 19px/1 "Space Grotesk",sans-serif;letter-spacing:-.06em}
+.bento-header .brand small{font:600 8px "Space Grotesk",sans-serif;letter-spacing:.1em}
+.bento-header .nav-links{gap:5px;font:600 12px "Space Grotesk",sans-serif}
+.bento-header .nav-links a{padding:9px 12px;border-radius:9px}
+.bento-header .nav-book{border-radius:9px;background:#086669;color:#fff;font:700 11px "Space Grotesk",sans-serif}
+.bento-header .concept-switcher,.bento-header .menu-toggle{border-radius:9px;font-family:"Space Grotesk",sans-serif}
+@media(max-width:680px){
+  .bento-header .site-nav{width:calc(100% - 24px);margin:8px auto;padding:9px;border-radius:14px}
+}
+@media(hover:hover) and (pointer:fine){
+  .bento-header .nav-links a:hover,.bento-header .nav-links a:focus-visible{background:#e5f1ea;color:#086669}
+}
+.bento-welcome .bento-cta{display:inline-flex;align-items:center;gap:18px;border-radius:10px;background:#086669;color:#fff;font:700 12px "Space Grotesk",sans-serif}
+.bento-welcome .bento-cta::after{content:"↗";font-size:16px}
+@media(hover:hover) and (pointer:fine){
+  .bento-welcome .bento-cta:hover,.bento-welcome .bento-cta:focus-visible{transform:translateY(-3px);background:#f6cb59;color:#104e50}
+}

@@ -1,0 +1,109 @@
+.smart-concept{--teal:#086c70;--aqua:#b9e8e4;--ice:#eff8f8;--ink:#17464a;--button-bg:#086c70;--button-fg:#fff;background:#eff8f8;color:#17464a}
+.smart-header{background:#fff}
+.smart-header .site-nav{padding-top:18px;padding-bottom:18px}
+.smart-header .nav-book{border-radius:8px;background:#086c70}
+.smart-hero{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:5%;align-items:center;min-height:580px;padding:55px 8% 85px;background:linear-gradient(120deg,#0b7479,#075a62);color:#fff}
+.smart-hero::before{position:absolute;inset:0;content:"";background:radial-gradient(circle at 8% 15%,#ffffff20 0 1px,transparent 2px);background-size:27px 27px;opacity:.45}
+.smart-hero-copy{position:relative;z-index:1}
+.smart-live{display:inline-flex;align-items:center;gap:8px;font-size:9px;letter-spacing:.16em}
+.smart-live i{width:7px;height:7px;border-radius:50%;background:#9de3c3;box-shadow:0 0 0 4px #9de3c32c}
+.smart-hero h1{margin:20px 0;font:600 clamp(56px,7vw,94px)/.88 "DM Sans",Arial,sans-serif;letter-spacing:-.08em}
+.smart-hero h1 em{color:#9fe0d9;font-style:normal}
+.smart-hero-copy>p{max-width:430px;color:#ffffffcf;font-size:13px}
+.smart-trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.smart-trust span{padding:7px 10px;border:1px solid #ffffff5d;border-radius:30px;font-size:9px}
+.smart-hero>img{position:relative;z-index:1;width:100%;height:420px;object-fit:cover;border:1px solid #ffffff58;border-radius:22px;box-shadow:0 20px 50px #06383d4d}
+.smart-scroll{position:absolute;bottom:25px;left:8%;font-size:8px;letter-spacing:.16em}
+.smart-booking{position:relative;z-index:2;max-width:1140px;margin:-40px auto 0;padding:34px 38px;border:1px solid #fff;background:#ffffffed;border-radius:14px;box-shadow:0 20px 60px #14525718;backdrop-filter:blur(14px)}
+.smart-booking-heading{display:flex;align-items:end;justify-content:space-between;gap:20px}
+.smart-booking-heading h2{margin:0;font:600 clamp(28px,4vw,45px)/1 "DM Sans",Arial,sans-serif;letter-spacing:-.05em}
+.smart-booking-heading p{margin:0;color:#617a7b;font-size:10px}
+.smart-booking .booking-form{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:22px}
+.smart-booking .booking-form label{color:#31585a}
+.smart-booking .booking-form input,.smart-booking .booking-form select{min-height:48px;border:1px solid #5b878640;border-radius:7px;background:#f8fbfb}
+.smart-button{grid-column:1/-1;border-radius:7px;background:#086c70}
+.smart-pricing{display:grid;grid-template-columns:.65fr 1.35fr;gap:6%;padding:90px 8% 70px}
+.smart-section-heading h2,.smart-included .smart-section-heading h2,.smart-help h2,.smart-location h2{margin:12px 0;font:600 clamp(40px,5.5vw,70px)/.94 "DM Sans",Arial,sans-serif;letter-spacing:-.065em}
+.smart-section-heading p{max-width:340px;color:#62797a;font-size:12px}
+.smart-rate-list{display:grid;gap:13px}
+.smart-rate{display:grid;grid-template-columns:1fr .9fr auto;gap:20px;align-items:center;padding:22px;border:1px solid #d5e5e3;border-radius:12px;background:#fff;box-shadow:0 8px 25px #17464a0b}
+.smart-rate-title h3{margin:11px 0;font:600 24px "DM Sans",Arial,sans-serif}
+.smart-rate-title p{margin:0;color:#637879;font-size:10px}
+.smart-badge{display:inline-block;padding:6px 9px;border-radius:30px;background:#d7f0eb;color:#086c70;font-size:8px;font-weight:700;letter-spacing:.1em}
+.smart-rate-price{display:grid;grid-template-columns:1fr auto;gap:5px 10px;align-items:baseline}
+.smart-rate-price span{color:#657c7d;font-size:9px}
+.smart-rate-price strong{font-size:18px;white-space:nowrap}
+.smart-rate-price small{margin-left:3px;font-size:8px;font-weight:400}
+.smart-select{padding:9px 11px;border:1px solid #086c70;border-radius:7px;color:#086c70;font-size:9px;font-weight:700;white-space:nowrap}
+.smart-rate-weekend{border-color:#78c7be;background:#eaf8f5}
+.smart-rate-weekend .smart-badge{background:#086c70;color:#fff}
+.smart-rate.is-selected{border-color:#38a7a5;box-shadow:0 15px 32px #17464a19}
+.smart-included{display:grid;grid-template-columns:.62fr 1.38fr;gap:7%;padding:80px 8%;background:#dff0ed}
+.included-list{border-top:1px solid #4f81804c}
+.included-list article{display:grid;grid-template-columns:30px 1fr 120px;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid #4f81804c}
+.included-list article>span{font-size:9px;color:#398384}
+.included-list h3{margin:0 0 5px;font-size:15px}
+.included-list p{margin:0;color:#5a7474;font-size:10px}
+.included-list img{width:120px;height:76px;object-fit:cover;border-radius:5px}
+.smart-gallery{padding:75px 0 75px 8%}
+.smart-gallery .gallery-photo{border-radius:10px}
+.smart-gallery .gallery-photo img{height:280px}
+.smart-help{display:grid;grid-template-columns:.7fr 1.3fr;gap:8%;padding:75px 9%;background:#fff}
+.smart-help>div:first-child>p{font-size:12px}
+.smart-text{margin-top:15px;padding:0 0 5px;border:0;border-bottom:1px solid #086c70;background:none;color:#086c70;font-size:10px;font-weight:700}
+.smart-help .faq-wrap details{border-color:#17464a20}
+.smart-help .faq-wrap summary{font-size:13px}
+.smart-location{background:#dff0ed}
+.smart-location h2{font-size:clamp(42px,5vw,66px)}
+.smart-location a{font-size:11px;font-weight:700}
+.smart-footer{background:#17464a;color:#eff8f8}
+.smart-footer .brand small{color:#a7dcd7}
+.smart-concept .floating-book{border-radius:8px;background:#086c70}
+@media(max-width:900px){
+  .smart-booking{margin:-25px 4% 0}
+  .smart-rate{grid-template-columns:1fr 1fr}
+  .smart-select{grid-column:1/-1;justify-self:start}
+}
+@media(max-width:680px){
+  .smart-hero{grid-template-columns:1fr;gap:25px;padding:45px 6% 70px}
+  .smart-hero h1{font-size:clamp(56px,14vw,82px)}
+  .smart-hero>img{height:280px}
+  .smart-scroll{left:6%;bottom:20px}
+  .smart-booking{margin:-18px 12px 0;padding:24px 18px}
+  .smart-booking-heading{align-items:flex-start;flex-direction:column;gap:8px}
+  .smart-booking .booking-form{grid-template-columns:1fr 1fr}
+  .smart-pricing{grid-template-columns:1fr;gap:22px;padding:65px 5%}
+  .smart-rate{grid-template-columns:1fr;gap:12px;padding:18px}
+  .smart-rate-price{max-width:300px}
+  .smart-select{grid-column:auto}
+  .smart-included{grid-template-columns:1fr;gap:20px;padding:60px 5%}
+  .included-list article{grid-template-columns:24px 1fr 85px;gap:9px}
+  .included-list img{width:85px;height:68px}
+  .smart-gallery{padding-left:5%}
+  .smart-gallery .gallery-photo img{height:240px}
+  .smart-help{grid-template-columns:1fr;gap:20px;padding:60px 6%}
+}
+@media(hover:hover) and (pointer:fine){
+  .smart-rate{transition:transform .3s,border-color .3s,box-shadow .3s}
+  .smart-rate:hover,.smart-rate:focus-within{transform:translateY(-4px);border-color:#38a7a5;box-shadow:0 15px 32px #17464a19}
+  .smart-rate-weekend.is-selected{border-color:#086c70;background:#e1f3f0}
+  .smart-select{transition:background .25s,color .25s,transform .25s}
+  .smart-select:hover,.smart-select:focus-visible{transform:translateY(-2px);background:#086c70;color:#fff}
+  .included-list article{transition:padding .25s,border-color .25s}
+  .included-list article img{transition:transform .35s,border-radius .35s}
+  .included-list article:hover,.included-list article:focus-within{padding-left:6px;border-color:#086c70}
+  .included-list article:hover img,.included-list article:focus-within img{transform:scale(1.04);border-radius:8px}
+}
+/* Compact sticky booking utility bar in a crisp product sans-serif. */
+.smart-header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 5px 22px #17464a12}
+.smart-header .site-nav{max-width:1500px;margin:0 auto}
+.smart-header .brand strong{font:800 15px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;color:#086c70}
+.smart-header .brand small{font:600 8px "Plus Jakarta Sans",sans-serif;letter-spacing:.1em}
+.smart-header .nav-links{font:600 11px "Plus Jakarta Sans",sans-serif}
+.smart-header .nav-links a{padding:8px 0}
+.smart-header .nav-book{border-radius:8px;background:#086c70;color:#fff;font:700 11px "Plus Jakarta Sans",sans-serif;box-shadow:0 4px 12px #086c7026}
+.smart-header .concept-switcher,.smart-header .menu-toggle{border-radius:8px;font-family:"Plus Jakarta Sans",sans-serif}
+.smart-hero .smart-scroll{right:8%;left:auto;display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid #ffffff8a;border-radius:10px;background:#086c70e8;color:#fff;box-shadow:0 8px 24px #06383d42;backdrop-filter:blur(8px);font:700 10px "Plus Jakarta Sans",sans-serif;letter-spacing:.04em}
+@media(hover:hover) and (pointer:fine){
+  .smart-hero .smart-scroll:hover,.smart-hero .smart-scroll:focus-visible{transform:translateY(-3px);background:#075a62}
+}

@@ -1,0 +1,111 @@
+.family-concept{--grass:#16826e;--sun:#ffca47;--coral:#ff736b;--sky:#72cadb;--paper:#fff5df;--button-bg:#ffca47;--button-fg:#14473e;background:#fff5df;color:#164b42}
+.family-header{background:#fff5df}
+.family-header .nav-book{border-radius:40px;background:#ffca47;color:#174e43}
+.family-hero{position:relative;display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;gap:4%;padding:50px 7% 75px;overflow:hidden}
+.family-hero-copy{position:relative;z-index:1}
+.family-tag{display:inline-block;padding:8px 13px;border-radius:30px;background:#d9f1e7;font-size:9px;font-weight:900;letter-spacing:.09em}
+.family-hero h1{margin:22px 0;font:900 clamp(57px,7.5vw,103px)/.9 "DM Sans",Arial,sans-serif;letter-spacing:-.08em}
+.family-hero h1 em{color:#ec6a5e;font-style:normal}
+.family-hero-copy>p{max-width:400px;color:#5b7068}
+.family-button{border-radius:50px;background:#ffca47;color:#14473e}
+.family-photo{position:relative;height:510px;overflow:hidden;border:9px solid #fff;border-radius:47% 47% 24px 24px;box-shadow:0 16px 40px #536f5220}
+.family-photo img{width:100%;height:100%;object-fit:cover}
+.family-photo>span{position:absolute;bottom:14px;left:50%;padding:7px 11px;border-radius:20px;background:#fff;font-size:8px;font-weight:900;white-space:nowrap;transform:translateX(-50%)}
+.family-sun{position:absolute;top:10%;right:5%;display:grid;place-content:center;width:92px;height:92px;border-radius:50%;background:#ff736b;color:white;font-size:12px;font-weight:900;line-height:1;text-align:center;transform:rotate(8deg)}
+.family-confetti{position:absolute;right:4%;bottom:20px;color:#e89648;font-size:28px}
+.family-benefits{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:18px 5%;background:#ffdf91}
+.family-benefits span{padding:8px 12px;border-radius:20px;background:#fff9e9;font-size:10px;font-weight:700}
+.family-benefits span:hover{animation:family-bounce .28s ease}
+@keyframes family-bounce{50%{transform:translateY(-4px) rotate(-2deg)}}
+.family-activities{display:grid;grid-template-columns:.58fr 1.42fr;gap:7%;padding:90px 8%}
+.family-section-title h2,.family-meals h2,.family-packages .family-section-title h2,.family-booking h2,.family-faq h2{margin:12px 0;font:900 clamp(44px,6vw,76px)/.9 "DM Sans",Arial,sans-serif;letter-spacing:-.075em}
+.family-section-title p{max-width:350px;color:#657369;font-size:13px}
+.family-activity-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:300px 240px;gap:12px}
+.family-activity{position:relative;overflow:hidden;border-radius:20px;background:#1e5749;color:white}
+.family-activity img{width:100%;height:100%;object-fit:cover}
+.family-activity::after{position:absolute;inset:30% 0 0;content:"";background:linear-gradient(transparent,#14362fcb)}
+.family-activity>span,.family-activity h3{position:absolute;z-index:1;left:18px}
+.family-activity>span{bottom:76px;font-size:8px;font-weight:900;letter-spacing:.13em}
+.family-activity h3{bottom:15px;margin:0;font:900 29px/.95 "DM Sans",Arial,sans-serif;letter-spacing:-.05em}
+.family-activity-pool{grid-row:span 2}
+.family-activity-pool h3{font-size:43px}
+.family-activity-play{background:#f9b938;color:#184d43}
+.family-activity-games{background:#73c9d6}
+.family-activity-rooms{grid-column:2}
+.family-meals{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:7%;padding:70px 9%;background:#d6f0e2}
+.family-meals h2{font-size:clamp(42px,5.5vw,70px)}
+.family-meals p{max-width:390px;font-size:13px}
+.family-meals>img{width:100%;height:380px;object-fit:cover;border-radius:22px 90px 22px 22px}
+.family-inline{padding:0 0 5px;border:0;border-bottom:2px solid #164b42;background:none;font-size:11px;font-weight:900}
+.family-packages{padding:85px 8%;background:#ffdf91}
+.family-packages .family-section-title{max-width:750px}
+.family-packages .rates{gap:14px}
+.family-rate-card{border:3px solid #164b42;border-radius:20px;background:#fff9eb}
+.family-rate-card h3{font:900 30px "DM Sans",Arial,sans-serif}
+.family-rate-card .button{background:#164b42;color:#fff9eb}
+.children-note{margin-top:20px;font-size:12px}
+.family-gallery{padding:80px 0 80px 8%;background:#fffaf0}
+.family-gallery .family-section-title{padding-right:8%}
+.family-gallery .gallery-photo{border-radius:18px}
+.family-gallery .gallery-photo img{height:300px}
+.family-booking{background:#16826e}
+.family-booking h2{font-size:clamp(48px,7vw,84px)}
+.family-booking .booking-form input,.family-booking .booking-form select{border:0;border-radius:8px}
+.family-booking .button{background:#ffca47}
+.family-booking .fine-print{color:#e6fff7}
+.family-faq{max-width:1000px;padding:80px 8%}
+.family-faq details{border-color:#164b4230}
+.family-faq summary{font-weight:900}
+.family-faq .family-inline{margin-top:18px}
+.family-location{background:#d6f0e2}
+.family-location h2{font:900 clamp(42px,5vw,64px)/.92 "DM Sans",Arial,sans-serif;letter-spacing:-.06em}
+.family-footer{background:#164b42;color:#fff5df}
+.family-footer .brand small{color:#ffdf91}
+.family-concept .floating-book{background:#ffca47;color:#164b42}
+@media(max-width:680px){
+  .family-hero{grid-template-columns:1fr;gap:25px;padding:35px 5% 55px}
+  .family-hero h1{font-size:clamp(57px,15vw,86px)}
+  .family-photo{height:370px}
+  .family-sun{right:2%;top:-4%;width:73px;height:73px;font-size:10px}
+  .family-confetti{display:none}
+  .family-benefits{justify-content:flex-start}
+  .family-activities{grid-template-columns:1fr;gap:20px;padding:60px 5%}
+  .family-activity-grid{grid-template-rows:260px 200px 200px}
+  .family-activity h3{font-size:23px}
+  .family-activity-pool h3{font-size:36px}
+  .family-meals{grid-template-columns:1fr;gap:25px;padding:55px 6%}
+  .family-meals>img{height:280px}
+  .family-packages{padding:60px 5%}
+  .family-gallery{padding-left:5%}
+  .family-gallery .gallery-photo img{height:250px}
+  .family-booking{padding:60px 5%}
+  .family-faq{padding:60px 6%}
+}
+@media(hover:hover) and (pointer:fine){
+  .family-activity{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+  .family-activity img{transition:transform .5s}
+  .family-activity:hover,.family-activity:focus-within{transform:translateY(-6px) rotate(.3deg);box-shadow:0 16px 30px #164b4226}
+  .family-activity:hover img,.family-activity:focus-within img{transform:scale(1.04)}
+  .family-activity>span{transition:transform .3s,color .3s}
+  .family-activity:hover>span,.family-activity:focus-within>span{transform:rotate(-2deg) translateY(-3px);color:#ffdf91}
+  .family-rate-card{transition:transform .3s,box-shadow .3s}
+  .family-rate-card:hover,.family-rate-card:focus-within{transform:translateY(-5px);box-shadow:0 14px 28px #71551a21}
+}
+/* Playful clubhouse capsule with soft, colorful link chips. */
+.family-header .site-nav{width:min(1360px,calc(100% - 40px));margin:10px auto;padding:12px 18px;border:2px solid #e8f4e9;border-radius:25px;background:#fff;box-shadow:0 7px 0 #f1d78d}
+.family-header .brand strong{font:800 20px/1 "Nunito",sans-serif;letter-spacing:-.04em}
+.family-header .brand small{font:800 8px "Nunito",sans-serif;letter-spacing:.12em}
+.family-header .nav-links{font:800 12px "Nunito",sans-serif}
+.family-header .nav-links a{padding:8px 11px;border-radius:22px;transition:background .2s,color .2s,transform .2s}
+.family-header .nav-book{border-radius:24px;background:#ffca47;color:#174e43;font:800 12px "Nunito",sans-serif}
+.family-header .concept-switcher,.family-header .menu-toggle{border-radius:18px;font-family:"Nunito",sans-serif}
+@media(max-width:680px){
+  .family-header .site-nav{width:calc(100% - 20px);margin:8px auto;padding:10px 12px;border-radius:20px}
+}
+@media(hover:hover) and (pointer:fine){
+  .family-header .nav-links a:hover,.family-header .nav-links a:focus-visible{transform:translateY(-2px);background:#d9f1e7;color:#164b42}
+}
+.family-hero-copy .family-button{padding:14px 20px;border:3px solid #fff;border-radius:50px;background:#ffca47;color:#174e43;box-shadow:0 5px 0 #ec6a5e;font:900 14px "Nunito",sans-serif}
+@media(hover:hover) and (pointer:fine){
+  .family-hero-copy .family-button:hover,.family-hero-copy .family-button:focus-visible{transform:translateY(-3px) rotate(-1deg);box-shadow:0 8px 0 #ec6a5e}
+}

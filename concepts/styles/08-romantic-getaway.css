@@ -1,0 +1,119 @@
+.romance-concept{--rose:#c47665;--clay:#9b594c;--paper:#f7e9e1;--ink:#633e37;--button-bg:#9b594c;--button-fg:#fff5ee;background:var(--paper);color:#633e37}
+.romance-header{background:var(--paper)}
+.romance-header .nav-book{border-radius:40px;background:#9b594c;color:#fff5ee}
+.romance-hero{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:7%;min-height:710px;padding:45px 10% 70px}
+.romance-photo{position:relative;height:580px;overflow:hidden;border-radius:49% 49% 4px 4px}
+.romance-photo img{width:100%;height:100%;object-fit:cover}
+.romance-photo>span{position:absolute;bottom:15px;left:50%;padding:8px 13px;border-radius:30px;background:#f7e9e1;font-size:8px;letter-spacing:.15em;white-space:nowrap;transform:translateX(-50%)}
+.romance-copy{position:relative}
+.romance-copy h1{margin:18px 0;font:400 clamp(62px,8vw,112px)/.86 "DM Serif Display",Georgia,serif;letter-spacing:-.06em}
+.romance-copy h1 em,.romance-concept em{color:#bd7765;font-weight:400}
+.romance-copy p{max-width:370px;color:#80665e;font-size:13px}
+.romance-link{display:inline-flex;gap:15px;margin-top:22px;padding-bottom:7px;border-bottom:1px solid #9b594c;font-size:10px;letter-spacing:.11em;text-transform:uppercase}
+.romance-postmark{position:absolute;right:5%;top:-90px;display:grid;place-content:center;width:78px;height:78px;border:1px solid #9b594c;border-radius:50%;font:italic 11px Georgia,serif;line-height:1.2;text-align:center;transform:rotate(12deg)}
+.romance-side-note{position:absolute;right:4%;bottom:46px;font-size:8px;letter-spacing:.18em;writing-mode:vertical-rl}
+.romance-letter{max-width:800px;margin:auto;padding:75px 8% 95px;text-align:center}
+.romance-letter h2{margin:18px 0;font:400 clamp(48px,7vw,86px)/.95 "DM Serif Display",Georgia,serif}
+.romance-letter h2 em{font-style:italic}
+.romance-letter p{max-width:570px;margin:auto;color:#80665e;font:14px/1.8 Georgia,serif}
+.letter-signoff{display:block;margin-top:30px;font:italic 14px Georgia,serif}
+.letter-signoff i{font-size:21px}
+.romance-stay{display:grid;grid-template-columns:.7fr 1.3fr;gap:9%;align-items:center;padding:80px 9%;background:#efd8ce}
+.romance-stay-title h2,.romance-experiences .section-title h2,.romance-dining h2,.romance-faq h2{margin:12px 0;font:400 clamp(45px,6vw,76px)/.96 "DM Serif Display",Georgia,serif}
+.romance-stay-title p{max-width:340px;color:#80665e;font-size:12px}
+.romance-rate-stack{display:grid;gap:12px}
+.romance-rate{padding:22px 24px;border:1px solid #9b594c67;background:#f9eee8}
+.romance-rate>span{font-size:8px;letter-spacing:.16em}
+.romance-rate>div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:12px 0}
+.romance-rate h3{margin:0;font:400 25px "DM Serif Display",Georgia,serif}
+.romance-rate strong{font:400 25px "DM Serif Display",Georgia,serif;white-space:nowrap}
+.romance-rate strong small{font:11px "DM Sans",Arial,sans-serif}
+.romance-rate p{margin:8px 0;color:#80665e;font-size:10px}
+.romance-rate>a{display:inline-block;margin-top:7px;padding-bottom:4px;border-bottom:1px solid;font-size:10px}
+.romance-weekend{background:#713e36;color:#fff1e9}
+.romance-weekend p{color:#f0d7cd}
+.romance-person-rate{margin:4px 0;font-size:10px;color:#80665e}
+.romance-moments{position:relative;display:grid;grid-template-columns:.8fr .7fr .8fr;grid-template-rows:180px 260px;gap:16px;align-items:center;padding:90px 11%;background:#f7e9e1}
+.romance-moments img{width:100%;height:100%;object-fit:cover}
+.moment-tall{grid-row:span 2;border-radius:180px 180px 0 0}
+.moment-caption{padding:20px}
+.moment-caption h2{font:400 clamp(35px,4.7vw,60px)/.98 "DM Serif Display",Georgia,serif}
+.moment-small{grid-column:2/4;grid-row:2;height:260px!important;border-radius:0 110px 0 0}
+.moment-note{position:absolute;right:11%;bottom:60px;margin:0;padding:8px 12px;background:#f7e9e1;font:italic 12px Georgia,serif}
+.romance-experiences{padding:85px 9%;background:#f0ded5}
+.romance-moment-list article{display:grid;grid-template-columns:50px 1fr 170px;gap:20px;align-items:center;padding:15px 0;border-top:1px solid #9b594c56}
+.romance-moment-list article>span{font-size:9px}
+.romance-moment-list h3{margin:0 0 6px;font:400 24px "DM Serif Display",Georgia,serif}
+.romance-moment-list p{max-width:430px;margin:0;color:#80665e;font-size:11px}
+.romance-moment-list img{width:170px;height:100px;object-fit:cover;border-radius:80px 80px 0 0}
+.romance-gallery{padding:80px 0 80px 9%}
+.romance-gallery h2{font:400 clamp(44px,6vw,72px) "DM Serif Display",Georgia,serif}
+.romance-gallery .gallery-photo{border-radius:140px 140px 0 0}
+.romance-gallery .gallery-photo img{height:320px}
+.romance-booking{display:grid;grid-template-columns:.8fr 1.2fr;gap:7%;align-items:center;padding:75px 9%;background:#713e36;color:#fff1e9}
+.romance-booking h2{font:400 clamp(44px,6vw,76px)/.95 "DM Serif Display",Georgia,serif}
+.romance-booking p{max-width:360px;color:#f0d7cd;font-size:12px}
+.romance-booking .button{border-radius:30px;background:#e8aa95;color:#482f2b}
+.romance-dining{background:#efd8ce}
+.romance-dining h2{font-size:clamp(42px,5vw,63px)}
+.romance-text{padding:0 0 5px;border:0;border-bottom:1px solid;background:none;color:inherit;font-size:10px}
+.romance-faq{max-width:950px}
+.romance-faq details{border-color:#9b594c38}
+.romance-faq summary{font:400 19px "DM Serif Display",Georgia,serif}
+.romance-faq .romance-text{margin-top:20px}
+.romance-footer{background:#633e37;color:#fff1e9}
+.romance-footer .brand small{color:#e6b29f}
+.romance-concept .floating-book{background:#9b594c}
+@media(max-width:680px){
+  .romance-hero{grid-template-columns:1fr;gap:25px;padding:30px 6% 55px}
+  .romance-photo{height:410px}
+  .romance-copy h1{font-size:clamp(61px,16vw,92px)}
+  .romance-postmark{top:-38px;right:3%;width:65px;height:65px}
+  .romance-side-note{display:none}
+  .romance-letter{padding:60px 7%}
+  .romance-stay{grid-template-columns:1fr;gap:25px;padding:60px 6%}
+  .romance-rate>div{align-items:flex-start;flex-direction:column}
+  .romance-moments{grid-template-columns:1fr 1fr;grid-template-rows:240px 190px;padding:55px 6%;gap:10px}
+  .moment-tall{grid-row:span 2}
+  .moment-caption{padding:10px}
+  .moment-caption h2{font-size:37px}
+  .moment-small{grid-column:2;grid-row:2;height:190px!important}
+  .moment-note{right:7%;bottom:29px;font-size:9px}
+  .romance-experiences{padding:60px 6%}
+  .romance-moment-list article{grid-template-columns:25px 1fr 90px;gap:9px}
+  .romance-moment-list img{width:90px;height:80px}
+  .romance-gallery{padding-left:6%}
+  .romance-gallery .gallery-photo img{height:260px}
+  .romance-booking{grid-template-columns:1fr;gap:15px;padding:60px 6%}
+}
+@media(hover:hover) and (pointer:fine){
+  .romance-rate{transition:transform .4s ease,box-shadow .4s,border-color .4s}
+  .romance-rate:hover,.romance-rate:focus-within{transform:translateY(-5px);border-color:#bd7765;box-shadow:0 14px 28px #713e3617}
+  .romance-rate>a,.romance-text{transition:color .3s,border-color .3s}
+  .romance-rate>a:hover,.romance-rate>a:focus-visible,.romance-text:hover,.romance-text:focus-visible{color:#bd7765;border-color:#bd7765}
+  .romance-moment-list article img{transition:transform .45s,border-radius .45s}
+  .romance-moment-list article:hover img,.romance-moment-list article:focus-within img{transform:scale(1.04);border-radius:90px 90px 0 0}
+  .romance-moment-list article h3{transition:color .3s}
+  .romance-moment-list article:hover h3,.romance-moment-list article:focus-within h3{color:#bd7765}
+}
+/* Romantic centered wordmark, delicate serif links, rose CTA. */
+.romance-header{border-bottom:1px solid #9b594c24}
+.romance-header .brand strong{font:500 21px/1 "Playfair Display",Georgia,serif;letter-spacing:.04em}
+.romance-header .brand small{font:500 8px "DM Sans",Arial,sans-serif;letter-spacing:.17em}
+.romance-header .nav-links{font:500 13px "Playfair Display",Georgia,serif}
+.romance-header .nav-book{border-radius:30px;background:#9b594c;color:#fff5ee;font:600 11px "DM Sans",Arial,sans-serif;letter-spacing:.03em}
+.romance-header .concept-switcher{border-radius:30px}
+.romance-header .menu-toggle{border-radius:30px}
+@media(min-width:681px){
+  .romance-header .site-nav{display:grid;grid-template-columns:1fr auto 1fr}
+  .romance-header .nav-links{justify-self:center;gap:clamp(18px,2.6vw,36px)}
+  .romance-header .nav-tools{justify-self:end}
+}
+@media(hover:hover) and (pointer:fine){
+  .romance-header .nav-links a:hover,.romance-header .nav-links a:focus-visible{color:#bd7765}
+}
+.romance-copy .romance-link{align-items:center;gap:12px;margin-top:23px;padding:11px 18px;border:1px solid #d5a99c;border-radius:99px;background:#f3d9ce;color:#633e37;font:italic 600 13px "Playfair Display",Georgia,serif;letter-spacing:0;text-transform:none}
+.romance-copy .romance-link span{font-size:14px}
+@media(hover:hover) and (pointer:fine){
+  .romance-copy .romance-link:hover,.romance-copy .romance-link:focus-visible{background:#9b594c;color:#fff5ee}
+}

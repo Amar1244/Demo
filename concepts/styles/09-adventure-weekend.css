@@ -1,0 +1,113 @@
+.adventure-concept{--forest:#183c2d;--lime:#d9f243;--orange:#f28b3c;--paper:#f2f4df;--button-bg:#d9f243;--button-fg:#183c2d;background:var(--paper);color:#183c2d;font-family:"DM Sans",Arial,sans-serif}
+.adventure-header{background:var(--paper);border-bottom:2px solid #183c2d}
+.adventure-header .brand strong{font-weight:900;letter-spacing:.04em}
+.adventure-header .nav-book{border:2px solid #183c2d;border-radius:0;background:transparent;color:#183c2d;text-transform:uppercase}
+.adventure-header .concept-switcher option{background:#fff;color:#183c2d}
+.adventure-hero{padding:35px 7% 55px}
+.adventure-coordinates{display:flex;justify-content:space-between;font-size:8px;font-weight:900;letter-spacing:.16em}
+.adventure-hero h1{margin:37px 0 19px;font:900 clamp(120px,24vw,310px)/.68 "DM Sans",Arial,sans-serif;letter-spacing:-.12em}
+.adventure-hero-bottom{display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:6%}
+.adventure-hero-bottom>img{width:100%;height:420px;object-fit:cover;border:3px solid #183c2d;filter:saturate(.8)}
+.adventure-hero-bottom>div{padding:20px 0}
+.adventure-hero-bottom h2{margin:12px 0;font:900 clamp(38px,5vw,65px)/.88 "DM Sans",Arial,sans-serif;letter-spacing:-.08em;text-transform:uppercase}
+.adventure-hero-bottom h2 em{color:#e47a35;font-style:normal}
+.adventure-hero-bottom p{max-width:340px;font-size:12px}
+.adventure-button{border:2px solid #183c2d;border-radius:0;background:#d9f243;color:#183c2d;text-transform:uppercase}
+.adventure-issue{display:block;margin-top:25px;font-size:8px;letter-spacing:.2em}
+.adventure-marquee{overflow:hidden;padding:15px 0;background:#d9f243;font-size:15px;font-weight:900;letter-spacing:.13em;white-space:nowrap}
+.adventure-marquee>div{width:max-content;animation:adventure-marquee 25s linear infinite}
+@keyframes adventure-marquee{to{transform:translateX(-45%)}}
+.adventure-activities{display:grid;grid-template-columns:.55fr 1.45fr;gap:8%;padding:90px 8%}
+.adventure-section-lead{position:sticky;top:88px;align-self:start}
+.adventure-section-lead h2,.adventure-basecamp .adventure-section-lead h2,.adventure-gallery .adventure-section-lead h2,.adventure-booking h2,.adventure-location h2{margin:12px 0;font:900 clamp(52px,7vw,92px)/.83 "DM Sans",Arial,sans-serif;letter-spacing:-.1em;text-transform:uppercase}
+.adventure-section-lead h2 em{color:#e47a35;font-style:normal}
+.adventure-section-lead p{max-width:320px;font-size:12px}
+.adventure-route{border-top:3px solid #183c2d}
+.route-stop{position:relative;display:grid;grid-template-columns:42px 160px 1fr;gap:18px;align-items:center;padding:13px 0;border-bottom:2px solid #183c2d}
+.route-number{align-self:start;padding-top:5px;font-size:11px;font-weight:900}
+.route-stop img{width:160px;height:112px;object-fit:cover;filter:saturate(.75)}
+.route-stop>div>span{font-size:8px;font-weight:900;letter-spacing:.12em}
+.route-stop h3{margin:6px 0;font:900 24px/.95 "DM Sans",Arial,sans-serif;letter-spacing:-.06em;text-transform:uppercase}
+.route-stop p{max-width:440px;margin:0;font-size:10px}
+.adventure-photo-break{position:relative;height:min(60vw,570px);min-height:320px;overflow:hidden;border-block:3px solid #183c2d}
+.adventure-photo-break img{width:100%;height:100%;object-fit:cover;filter:saturate(.72)}
+.adventure-photo-break span{position:absolute;right:0;bottom:0;padding:11px 15px;background:#d9f243;font-size:8px;font-weight:900;letter-spacing:.15em}
+.adventure-basecamp{display:grid;grid-template-columns:.55fr 1.45fr;gap:7%;align-items:center;padding:85px 8%;background:#183c2d;color:#f2f4df}
+.adventure-basecamp .rates{grid-template-columns:1fr}
+.adventure-basecamp .rate-card{border:2px solid #f2f4df6b;border-radius:0}
+.adventure-basecamp .rate-card h3{font:900 30px "DM Sans",Arial,sans-serif;text-transform:uppercase}
+.adventure-basecamp .rate-option{border-color:#f2f4df55}
+.adventure-basecamp .button{border-color:#d9f243}
+.adventure-gallery{display:grid;grid-template-columns:.58fr 1.42fr;gap:6%;padding:85px 0 85px 8%}
+.adventure-gallery .gallery-track{align-self:center}
+.adventure-gallery .gallery-photo{border:2px solid #183c2d;border-radius:0}
+.adventure-gallery .gallery-photo img{height:320px;filter:saturate(.75)}
+.adventure-gallery .gallery-photo span{background:#d9f243;color:#183c2d;font-weight:900}
+.adventure-booking{display:grid;grid-template-columns:.7fr 1.3fr;gap:8%;align-items:center;padding:75px 8%;background:#d9f243}
+.adventure-booking h2{font-size:clamp(50px,7vw,82px)}
+.adventure-booking .button{background:#183c2d;color:#f2f4df}
+.adventure-booking .booking-form input,.adventure-booking .booking-form select{border:2px solid #183c2d;border-radius:0}
+.adventure-faq{max-width:1050px;padding:80px 8%}
+.adventure-faq h2{font-size:clamp(48px,6vw,75px)}
+.adventure-faq details{border-bottom:2px solid #183c2d}
+.adventure-faq summary{font-weight:900;text-transform:uppercase}
+.adventure-link{margin-top:20px;padding:10px 13px;border:2px solid #183c2d;background:transparent;font-size:10px;font-weight:900;text-transform:uppercase}
+.adventure-location{background:#e4e9c6}
+.adventure-location h2{font-size:clamp(45px,5vw,69px)}
+.adventure-location .adventure-link{margin-bottom:20px}
+.adventure-footer{background:#183c2d;color:#f2f4df}
+.adventure-footer .brand small{color:#d9f243}
+.adventure-concept .floating-book{border:2px solid #183c2d;border-radius:0;background:#d9f243;color:#183c2d;text-transform:uppercase}
+@media(max-width:680px){
+  .adventure-hero{padding:28px 5% 40px}
+  .adventure-hero h1{margin:35px 0 22px;font-size:clamp(118px,30vw,190px)}
+  .adventure-hero-bottom{grid-template-columns:1fr;gap:18px}
+  .adventure-hero-bottom>img{height:300px}
+  .adventure-hero-bottom>div{padding:5px 0}
+  .adventure-activities{grid-template-columns:1fr;gap:25px;padding:60px 5%}
+  .adventure-section-lead{position:static}
+  .route-stop{grid-template-columns:28px 90px 1fr;gap:9px}
+  .route-stop img{width:90px;height:85px}
+  .route-stop h3{font-size:17px}
+  .route-stop p{font-size:9px}
+  .adventure-basecamp{grid-template-columns:1fr;gap:20px;padding:60px 5%}
+  .adventure-gallery{grid-template-columns:1fr;gap:10px;padding-left:5%}
+  .adventure-gallery .gallery-photo img{height:250px}
+  .adventure-booking{grid-template-columns:1fr;gap:15px;padding:60px 5%}
+  .adventure-faq{padding:60px 6%}
+}
+@media(prefers-reduced-motion:reduce){.adventure-marquee>div{animation:none;transform:none}}
+@media(hover:hover) and (pointer:fine){
+  .route-stop{transition:padding .25s,border-color .25s}
+  .route-stop img{transition:transform .35s,filter .35s}
+  .route-stop:hover,.route-stop:focus-within{padding-left:7px;border-color:#e47a35}
+  .route-stop:hover img,.route-stop:focus-within img{transform:scale(1.035);filter:saturate(1.15)}
+  .route-number{display:inline-block;transition:color .25s,transform .25s}
+  .route-stop:hover .route-number,.route-stop:focus-within .route-number{transform:translateX(3px);color:#e47a35}
+  .adventure-basecamp .rate-card{transition:transform .3s,border-color .3s}
+  .adventure-basecamp .rate-card:hover,.adventure-basecamp .rate-card:focus-within{transform:translateY(-4px);border-color:#d9f243}
+  .adventure-link:hover,.adventure-link:focus-visible{background:#d9f243}
+}
+/* High-contrast trailhead bar with numbered links and condensed lettering. */
+.adventure-header{background:#183c2d;color:#f2f4df}
+.adventure-header .site-nav{padding-top:12px;padding-bottom:12px;border-bottom:4px solid #d9f243}
+.adventure-header .brand strong{font:italic 700 25px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em}
+.adventure-header .brand small{font:600 8px "Barlow Condensed",sans-serif;letter-spacing:.19em}
+.adventure-header .nav-links{counter-reset:trail-link;font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.adventure-header .nav-links a{counter-increment:trail-link}
+.adventure-header .nav-links a::before{margin-right:7px;color:#d9f243;content:"0" counter(trail-link) " /"}
+.adventure-header .nav-book{border-color:#d9f243;border-radius:0;background:#d9f243;color:#183c2d;font:700 12px "Barlow Condensed",sans-serif;letter-spacing:.12em}
+.adventure-header .concept-switcher,.adventure-header .menu-toggle{border-radius:0;font-family:"Barlow Condensed",sans-serif}
+@media(min-width:681px) and (max-width:1100px){
+  .adventure-header .site-nav{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand tools" "links links";row-gap:12px;padding:14px clamp(16px,4vw,36px)}
+  .adventure-header .brand{grid-area:brand;min-width:0}
+  .adventure-header .nav-links{grid-area:links;display:flex;width:100%;justify-content:space-between;gap:12px}
+  .adventure-header .nav-links a{white-space:nowrap}
+  .adventure-header .nav-tools{grid-area:tools;display:flex;align-self:center;gap:8px;flex-shrink:0}
+  .adventure-header .concept-switcher{width:150px;max-width:150px;flex-shrink:0}
+  .adventure-header .nav-book{min-width:max-content;padding:10px 12px;white-space:nowrap;flex-shrink:0}
+}
+.adventure-hero-bottom .adventure-button{display:inline-flex;align-items:center;gap:16px;margin-top:10px;padding:13px 19px;border:0;border-right:4px solid #f28b3c;background:#d9f243;color:#183c2d;font:700 16px "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px))}
+@media(hover:hover) and (pointer:fine){
+  .adventure-hero-bottom .adventure-button:hover,.adventure-hero-bottom .adventure-button:focus-visible{transform:translateY(-3px);background:#f28b3c;color:#183c2d}
+}
